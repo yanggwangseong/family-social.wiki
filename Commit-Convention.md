@@ -54,8 +54,7 @@ feat: 신규 RFID 인식 기능 추가(#123)
 
 
 ## Emoji
-[gitmoji](https://github.com/carloscuesta/gitmoji)
-`먼저 git add 명령어로 변경 사항을 스테이징 하고, git commit -m 대신에  gitmoji -c 로 커밋메시지를 작성`
+
 
 아이콘 | 코드 | 설명 | 원문
 -- | -- | -- | --
