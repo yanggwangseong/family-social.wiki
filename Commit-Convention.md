@@ -1,5 +1,6 @@
 # Commit Convention
 ## Emoji
+[gitmoji](https://github.com/carloscuesta/gitmoji)
 아이콘 | 코드 | 설명 | 원문
 -- | -- | -- | --
 🎨 | `:art:` | 코드의 구조/형태 개선 | Improve structure / format of the code.
