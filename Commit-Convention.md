@@ -42,7 +42,7 @@ chore | 기타 사소한 변경사항 (빌드 스크립트 수정 등)
 - 예시
 
 ```
-feat: 신규 RFID 인식 기능 추가(#123)
+:sparkles: feat: 신규 RFID 인식 기능 추가(#123)
 
 신규 RFID 기능 인식 기능 추가
   - RFIDReader.java: 사용자 요건 사항으로 인한 RFID 인식 기능 추가
